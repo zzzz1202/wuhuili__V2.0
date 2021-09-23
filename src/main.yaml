@@ -87,7 +87,5 @@ $schema: Dialog
         谁: 小哈哥
         说:
         - 下面，我们先来学习Part1的内容：**面试的3大本质**。
-    - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/KOtywBj1Asry6wH3vZwEq.JPG
         
     - 调用: 目录
